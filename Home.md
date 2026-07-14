@@ -48,8 +48,8 @@ New here? Check out [[Getting-Started]] for a consolidated install + setup walkt
 ## Links
 
 - 📦 [NuGet Profile](https://www.nuget.org/profiles/hstarkar87)
-- 💻 [GitHub](https://github.com/MigrateIQ)
-- 📰 Newsletter: Cloud Code Chronicles
+- 💻 [GitHub](https://github.com/Transitio)
+- 📰 Newsletter: [Cloud Code Chronicles](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7356911859016364034)
 - 🐦 [@TransitioNET](https://x.com/TransitioNET) on X
 
 ## Contributing & Feedback
