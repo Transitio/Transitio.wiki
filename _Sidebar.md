@@ -6,7 +6,8 @@
 - [[Transitio.Validation]]
 - [[Transitio.Mediator]]
 
-[[Getting-Started]]
-[[Roadmap]]
-[[FAQ]]
-[[Contributing]]
+**More**
+- [[Getting-Started]]
+- [[Roadmap]]
+- [[FAQ]]
+- [[Contributing]]
