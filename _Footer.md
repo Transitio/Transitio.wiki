@@ -1,1 +1,1 @@
-_Footer
+[[Home]] · [MIT Licensed](https://github.com/Transitio/Transitio/blob/main/LICENSE.txt) · [NuGet](https://www.nuget.org/profiles/hstarkar87) · [GitHub](https://github.com/Transitio/Transitio) · [@TransitioNET](https://x.com/TransitioNET)
