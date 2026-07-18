@@ -5,6 +5,7 @@
 - [[Transitio.Dependency]]
 - [[Transitio.Validation]]
 - [[Transitio.Mediator]]
+- [[Transitio.Assertions]]
 
 **More**
 - [[Getting-Started]]
