@@ -9,7 +9,8 @@ Transitio is a family of lightweight, dependency-light .NET libraries — built 
 | **[Transitio.Mapper](https://www.nuget.org/packages/Transitio.Mapper)** | Object-to-object mapping |
 | **[Transitio.Dependency](https://www.nuget.org/packages/Transitio.Dependency)** | Dependency injection helpers |
 | **[Transitio.Validation](https://www.nuget.org/packages/Transitio.Validation)** | Validation pipeline |
-| **[Transitio.Mediator](https://www.nuget.org/packages/Transitio.Mediator)** | Mediator pattern — request/response, notifications, pipeline behaviors |
+| **[Transitio.Mediator](https://www.nuget.org/packages/Transitio.Mediator)** | Mediator pattern — request/response, notifications, pipeline behaviors 
+| **[Transitio.Assertions](https://www.nuget.org/packages/Transitio.Assertions)** | Fluent assertion library for unit tests |
 
 Each package is independent — install only what you need, no shared runtime dependency forcing you to pull in the whole family.
 
@@ -28,6 +29,7 @@ dotnet add package Transitio.Mapper
 dotnet add package Transitio.Dependency
 dotnet add package Transitio.Validation
 dotnet add package Transitio.Mediator
+dotnet add package Transitio.Assertions
 ```
 
 Each package has its own wiki page with detailed setup and usage:
@@ -36,6 +38,7 @@ Each package has its own wiki page with detailed setup and usage:
 - [[Transitio.Dependency]]
 - [[Transitio.Validation]]
 - [[Transitio.Mediator]]
+- [[Transitio.Assertions]]
 
 New here? Check out [[Getting-Started]] for a consolidated install + setup walkthrough.
 
